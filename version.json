@@ -1,7 +1,15 @@
 {
+  "url": "https://github.com/QuickStep2024/QStep/releases/download/v1.4.2/Quickstep.exe",
   "patch_version": 0,
-  "notes": "v1.4.1 업데이트",
-  "url": "https://github.com/QuickStep2024/QStep/releases/download/v1.4.1/Quickstep.exe",
+  "version": "1.4.2",
   "patch_url": "https://raw.githubusercontent.com/QuickStep2024/QStep/main/QStepScoreSyStem/patches/active_patch.py",
-  "version": "1.4.1"
+  "notes": [
+    "1.4.2",
+    "+크리스마스 테마 추가",
+    "+게임PC 컨트롤",
+    "",
+    "점수확인(ScoreSender)",
+    "+LEDPlayer브릿지기능",
+    "+게임PC 컨트롤"
+  ]
 }
