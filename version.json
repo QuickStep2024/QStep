@@ -1,12 +1,7 @@
 {
-  "notes": [
-    "1.4.3",
-    "+QR코드(고객선택용)",
-    "+영상 이메일 자동 전송",
-    "+성능 최적화"
-  ],
+  "notes": "test",
+  "version": "1.4.4",
   "patch_url": "https://raw.githubusercontent.com/QuickStep2024/QStep/main/QStepScoreSyStem/patches/active_patch.py",
-  "version": "1.4.3",
-  "patch_version": 0,
-  "url": "https://github.com/QuickStep2024/QStep/releases/download/v1.4.3/QuickStep.exe"
+  "url": "https://github.com/QuickStep2024/QStep/releases/download/v1.4.4/QuickStep.exe",
+  "patch_version": 0
 }
