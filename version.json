@@ -1,7 +1,11 @@
 {
-  "version": "1.4.5",
-  "notes": "test",
-  "url": "https://github.com/QuickStep2024/QStep/releases/download/v1.4.5/QuickStep.exe",
+  "version": "1.4.6",
+  "patch_url": "https://raw.githubusercontent.com/QuickStep2024/QStep/main/QStepScoreSyStem/patches/active_patch.py",
   "patch_version": 0,
-  "patch_url": "https://raw.githubusercontent.com/QuickStep2024/QStep/main/QStepScoreSyStem/patches/active_patch.py"
+  "notes": [
+    "1.4.6 멈춤 버그 제거",
+    "PyQt5 버전업문제 해결",
+    "시스템 안정화"
+  ],
+  "url": "https://github.com/QuickStep2024/QStep/releases/download/v1.4.6/QuickStep.exe"
 }
